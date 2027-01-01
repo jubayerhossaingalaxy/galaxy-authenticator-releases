@@ -1,7 +1,48 @@
-<!doctype html><html><head><meta charset="utf-8"><title>Privacy Policy — Galaxy Authenticator</title></head>
-<body style="font-family:sans-serif;max-width:720px;margin:40px auto;padding:0 16px">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy — Galaxy Authenticator</title>
+<style>body{font-family:system-ui,sans-serif;max-width:780px;margin:40px auto;padding:0 18px;line-height:1.65;color:#222}h1{color:#b45309}h2{margin-top:32px}footer{margin-top:48px;color:#666;font-size:14px}</style></head>
+<body>
 <h1>Privacy Policy — Galaxy Authenticator</h1>
-<p>We do not collect, sell, or share personal data. OTP secrets are stored locally in your browser.</p>
-<p>If you connect Google Drive, the extension uses the drive.file scope only to create and access its own backup files in a "Galaxy Authenticator" folder in your Drive. It cannot access your other files. Data goes directly from your browser to Google.</p>
-<p>Contact: jubayerhossaingalaxy@gmail.com</p>
+<p><strong>Last updated:</strong> 1 January 2027<br><strong>Developer:</strong> Jubayer Hossain<br><strong>Contact:</strong> jubayerhossaingalaxy@gmail.com</p>
+
+<h2>1. What Galaxy Authenticator is</h2>
+<p>Galaxy Authenticator is a browser extension that generates two-factor authentication (2FA) one-time codes (TOTP and HOTP) from secret keys you add yourself, for example by scanning a QR code or entering a setup key given by a website when you enable two-factor authentication.</p>
+
+<h2>2. Data we collect</h2>
+<p><strong>We collect no personal data.</strong> We have no servers, no analytics, no advertising, and no tracking. We do not sell, rent, or share your data with anyone.</p>
+
+<h2>3. Where your data is stored</h2>
+<p>Your OTP secret keys, account names, issuer names, and settings are stored locally in your own browser using the browser's extension storage. They never leave your device unless you explicitly use a backup or sync feature described below.</p>
+<p>If you set a password in the extension, your secrets are encrypted with a key derived from that password before being stored. We cannot recover your password or your secrets if you lose them.</p>
+
+<h2>4. Google Drive backup (optional)</h2>
+<p>If you choose to connect Google Drive, the extension asks Google for the <code>https://www.googleapis.com/auth/drive.file</code> permission. This permission only allows the extension to create and access files that the extension itself created. The extension creates a folder named <strong>"Galaxy Authenticator"</strong> in your Google Drive and stores backup files only inside that folder. The extension cannot see, read, or modify any of your other Google Drive files.</p>
+<p>Backup files are sent directly from your browser to Google over an encrypted connection. They do not pass through any server of ours. If you enabled password encryption, the backup is encrypted before upload. You can disconnect Google Drive at any time in the extension, and you can delete the "Galaxy Authenticator" folder in your Drive at any time.</p>
+<p>Our use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>5. Dropbox and OneDrive backup (optional)</h2>
+<p>If you connect Dropbox or Microsoft OneDrive, backups are uploaded directly from your browser to a folder named "Galaxy Authenticator" in your own account, in the same way as Google Drive. We never receive this data.</p>
+
+<h2>6. Permissions the extension uses</h2>
+<ul>
+<li><strong>Storage</strong> — to save your accounts and settings in your browser.</li>
+<li><strong>Identity</strong> — to sign you in to Google Drive, Dropbox, or OneDrive when you choose cloud backup.</li>
+<li><strong>Active tab / scripting</strong> — to scan a QR code shown on the current page and to autofill a code when you ask it to.</li>
+<li><strong>Clipboard write</strong> — to copy a code when you click it.</li>
+<li><strong>Context menus</strong> — to offer "scan QR code" in the right-click menu.</li>
+<li><strong>Alarms</strong> — to schedule automatic backups you enable.</li>
+</ul>
+
+<h2>7. Import and export</h2>
+<p>You can import accounts from other authenticator apps and export your accounts to a file. Exported plain-text files contain your secret keys in readable form — anyone who gets such a file can generate your codes. We recommend encrypted backup and deleting plain export files after use.</p>
+
+<h2>8. Children</h2>
+<p>Galaxy Authenticator is not directed at children and does not knowingly collect data from anyone.</p>
+
+<h2>9. Changes to this policy</h2>
+<p>If this policy changes, the updated version will be published at this same address with a new "Last updated" date.</p>
+
+<h2>10. Contact</h2>
+<p>Questions about privacy: jubayerhossaingalaxy@gmail.com</p>
+<footer>Galaxy Authenticator — <a href="./">Home</a> · <a href="terms.html">Terms of Service</a></footer>
 </body></html>
